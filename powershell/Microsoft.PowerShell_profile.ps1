@@ -92,9 +92,9 @@ Function Merge-Branch([string]$BranchName) {
 Set-Alias -Name "mb" -Description "Merge a branch into current branch" -Value Merge-Branch -Force
 
 Function Merge-Main() {
-  Merge-Branch("main")
+  Merge-Branch("dev-main")
 }
-Set-Alias -Name "mm" -Description "Merge main into current branch" -Value Merge-Main -Force
+Set-Alias -Name "mm" -Description "Merge dev-main into current branch" -Value Merge-Main -Force
 
 # Creates a new branch
 Function New-Branch([string]$BranchName) {
